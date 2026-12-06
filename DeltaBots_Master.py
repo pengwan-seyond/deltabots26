@@ -477,8 +477,10 @@ def Program_8(bot):
 
 
 def Program_9(bot):
-    """ID 9 - Spare. Set M = 10 to enable."""
-    pass  # Add route commands or import and call your member function.
+    """ID 8 - Michael: Mission 6, 7, 11 and 12."""
+    from Program9_Michael import Run
+
+    Run(bot)
 
 
 # ----- PROGRAM LOOKUP TABLE: TEAM MEMBERS EDIT OWNERS HERE -----
@@ -499,7 +501,7 @@ PROGRAMS = (
     (Program_6, "Justin", False),
     (Program_7, "Justin", False),
     (Program_8, "Michael", False),
-    (Program_9, "Robot_self_inspection", True),
+    (Program_9, "Michael", False),
 )
 
 
